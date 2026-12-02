@@ -18,4 +18,9 @@ public class Opera extends MusicalShow {
     public void setChoirSize(int choirSize) {
         this.choirSize = choirSize;
     }
+
+    @Override
+    public String toString() {
+        return "Либретто оперы - " + getLibrettoText() ;
+    }
 }

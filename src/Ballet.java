@@ -15,6 +15,11 @@ public class Ballet extends MusicalShow {
         return choreographer;
     }
 
+    @Override
+    public String toString() {
+        return "Либретто балета - " + getLibrettoText();
+    }
+
     public void setChoreographer(String choreographer) {
         this.choreographer = choreographer;
     }

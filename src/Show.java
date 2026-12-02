@@ -51,10 +51,12 @@ public class Show {
         if (listOfActors.isEmpty()) {
             System.out.println("Список актёров пуст.");
             return;
-        }
-        System.out.println("Актёры:");
-        for (Actor actor : listOfActors) {
-            System.out.println(actor);
+        } else {
+            System.out.println("Актёры " + getTitle() + " :");
+            for (Actor actor : listOfActors) {
+                System.out.println(actor);
+            }
+            System.out.println("");
         }
     }
 
@@ -74,15 +76,23 @@ public class Show {
    //тут есть вопрос, в задании говорится что на вход идет только фамилия, но если вдруг есть однофамильцы
     public void changeActor(String actorOldSurname, Actor newActor, ArrayList<Actor> listOfActors ) {
         if (!listOfActors.isEmpty()) {
+            int index = -1;
             for (Actor actor : listOfActors) {
                 if (actor.getSurname().equals(actorOldSurname)) {
-                    int index = listOfActors.indexOf(actor);
+                    index = listOfActors.indexOf(actor);
                     listOfActors.set(index, newActor);
                     return;
                 }
             }
+            if (index == -1) {
+                System.out.println("Такого актера нет в списке");
+                return;
+            }
+
+        } else {
+            System.out.println("Список актёров пуст.");
+
         }
-
-
     }
+
 }
