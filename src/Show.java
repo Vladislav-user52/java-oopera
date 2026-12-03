@@ -74,11 +74,15 @@ public class Show {
     }
 
    //тут есть вопрос, в задании говорится что на вход идет только фамилия, но если вдруг есть однофамильцы
-    public void changeActor(String actorOldSurname, Actor newActor, ArrayList<Actor> listOfActors ) {
+    public void changeActor(String actorOldSurname, Actor newActor ) {
         if (!listOfActors.isEmpty()) {
             int index = -1;
             for (Actor actor : listOfActors) {
                 if (actor.getSurname().equals(actorOldSurname)) {
+                    if (actor != newActor && listOfActors.contains(newActor)) {
+                        System.out.println("Этот актёр уже есть в составе.");
+                        return;
+                    }
                     index = listOfActors.indexOf(actor);
                     listOfActors.set(index, newActor);
                     return;

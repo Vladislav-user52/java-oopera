@@ -37,14 +37,14 @@ public class Theatre {
 
         ballet.printListOfActors();
 
-        show.changeActor("Петров", actor3, showActors);
+        show.changeActor("Петров", actor3);
 
         show.printListOfActors();
 
         System.out.println(ballet);
         System.out.println(opera);
 
-        opera.changeActor("Петров", actor2, operaActors);
+        opera.changeActor("Петров", actor2);
     }
 
 
