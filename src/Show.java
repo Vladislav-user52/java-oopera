@@ -56,7 +56,7 @@ public class Show {
             for (Actor actor : listOfActors) {
                 System.out.println(actor);
             }
-            System.out.println("");
+            System.out.println();
         }
     }
 
@@ -84,10 +84,8 @@ public class Show {
                     return;
                 }
             }
-            if (index == -1) {
-                System.out.println("Такого актера нет в списке");
-                return;
-            }
+            System.out.println("Такого актера нет в списке");
+            return;
 
         } else {
             System.out.println("Список актёров пуст.");
