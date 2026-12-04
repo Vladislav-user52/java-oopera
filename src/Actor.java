@@ -4,7 +4,7 @@ public class Actor extends Person {
 
     private int height;
 
-    public double getHeight() {
+    public int getHeight() {
         return height;
     }
 
