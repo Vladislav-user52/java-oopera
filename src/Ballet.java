@@ -1,17 +1,17 @@
 import java.util.ArrayList;
 
 public class Ballet extends MusicalShow {
-    private String choreographer;
+    private Person choreographer;
 
 
 
-    public Ballet(double duration, String title, Director director, ArrayList<Actor> listOfActors, String musicAuthor,
-                  String librettoText, String choreographer) {
+    public Ballet(double duration, String title, Director director, ArrayList<Actor> listOfActors, Person musicAuthor,
+                  String librettoText, Person choreographer) {
         super(duration, title, director, listOfActors, musicAuthor, librettoText);
         this.choreographer = choreographer;
     }
 
-    public String getChoreographer() {
+    public Person getChoreographer() {
         return choreographer;
     }
 
@@ -20,7 +20,7 @@ public class Ballet extends MusicalShow {
         return "Либретто балета - " + getLibrettoText();
     }
 
-    public void setChoreographer(String choreographer) {
+    public void setChoreographer(Person choreographer) {
         this.choreographer = choreographer;
     }
 }

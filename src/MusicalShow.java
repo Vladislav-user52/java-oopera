@@ -1,23 +1,23 @@
 import java.util.ArrayList;
 
 public class MusicalShow extends Show {
-    protected String musicAuthor;
+    protected Person musicAuthor;
     protected String librettoText;
 
 
 
     public MusicalShow(double duration, String title, Director director, ArrayList<Actor> listOfActors,
-                       String musicAuthor, String librettoText) {
+                       Person musicAuthor, String librettoText) {
         super(duration, title, director, listOfActors);
         this.musicAuthor = musicAuthor;
         this.librettoText = librettoText;
     }
 
-    public String getMusicAuthor() {
+    public Person getMusicAuthor() {
         return musicAuthor;
     }
 
-    public void setMusicAuthor(String musicAuthor) {
+    public void setMusicAuthor(Person musicAuthor) {
         this.musicAuthor = musicAuthor;
     }
 

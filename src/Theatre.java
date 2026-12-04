@@ -11,6 +11,10 @@ public class Theatre {
         Director director1 = new Director("Наталья", "Алексеева", Gender.FEMALE, 5);
         Director director2 = new Director("Алексей", "Марков", Gender.MALE, 10);
 
+        Person tchaikovsky = new Person("Пётр", "Чайковский", Gender.MALE);
+        Person prokofiev = new Person("Сергей", "Прокофьев", Gender.MALE);
+        Person petipa = new Person("Мариус", "Петипа", Gender.MALE);
+
         ArrayList<Actor> showActors = new ArrayList<>();
         showActors.add(actor1);
         showActors.add(actor2);
@@ -23,7 +27,7 @@ public class Theatre {
         operaActors.add(actor3);
 
         Opera opera = new Opera(180, "Оперный спектакль", director2, operaActors,
-                "П. И. Чайковский", "Оперное либретто",40  );
+                tchaikovsky, "Оперное либретто",40  );
 
         opera.printListOfActors();
 
@@ -32,8 +36,8 @@ public class Theatre {
         balletActors.add(actor2);
         balletActors.add(actor3);
 
-        Ballet ballet = new Ballet(150, "Балет", director1, balletActors, "С. С. Прокофьев",
-                "Либретто балета","М. Петипа" );
+        Ballet ballet = new Ballet(150, "Балет", director1, balletActors, prokofiev,
+                "Либретто балета",petipa );
 
         ballet.printListOfActors();
 

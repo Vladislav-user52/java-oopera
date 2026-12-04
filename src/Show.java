@@ -74,27 +74,39 @@ public class Show {
     }
 
    //тут есть вопрос, в задании говорится что на вход идет только фамилия, но если вдруг есть однофамильцы
-    public void changeActor(String actorOldSurname, Actor newActor ) {
-        if (!listOfActors.isEmpty()) {
-            int index = -1;
-            for (Actor actor : listOfActors) {
-                if (actor.getSurname().equals(actorOldSurname)) {
-                    if (actor != newActor && listOfActors.contains(newActor)) {
-                        System.out.println("Этот актёр уже есть в составе.");
-                        return;
-                    }
-                    index = listOfActors.indexOf(actor);
-                    listOfActors.set(index, newActor);
-                    return;
-                }
-            }
-            System.out.println("Такого актера нет в списке");
-            return;
+   public void changeActor(String oldSurname, Actor newActor) {
+       if (listOfActors.isEmpty()) {
+           System.out.println("Список актёров пуст.");
+           return;
+       }
 
-        } else {
-            System.out.println("Список актёров пуст.");
+       int matchingIndex = -1;
 
-        }
-    }
+       for (int i = 0; i < listOfActors.size(); i++) {
+           if (listOfActors.get(i).getSurname().equals(oldSurname)) {
+               if (matchingIndex != -1) {
+                   System.out.println("Найдено несколько актёров с такой фамилией.");
+                   return;
+               }
+               matchingIndex = i;
+           }
+       }
+
+       if (matchingIndex == -1) {
+           System.out.println("Такого актёра нет в списке.");
+           return;
+       }
+
+       if (listOfActors.get(matchingIndex).equals(newActor)) {
+           return;
+       }
+
+       if (listOfActors.contains(newActor)) {
+           System.out.println("Этот актёр уже есть в составе.");
+           return;
+       }
+
+       listOfActors.set(matchingIndex, newActor);
+   }
 
 }

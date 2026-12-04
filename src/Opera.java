@@ -5,7 +5,7 @@ public class Opera extends MusicalShow {
 
 
 
-    public Opera(double duration, String title,Director director, ArrayList<Actor> listOfActors, String musicAuthor,
+    public Opera(double duration, String title,Director director, ArrayList<Actor> listOfActors, Person musicAuthor,
                  String librettoText, int choirSize) {
         super(duration, title, director, listOfActors, musicAuthor, librettoText);
         this.choirSize = choirSize;
